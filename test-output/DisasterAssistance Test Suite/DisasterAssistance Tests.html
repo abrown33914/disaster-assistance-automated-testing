@@ -1,0 +1,280 @@
+<html>
+<head>
+<title>TestNG:  DisasterAssistance Tests</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>DisasterAssistance Tests</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>40/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Thu Apr 09 15:08:27 EDT 2026</td>
+</tr>
+<tr><td>Total time:</td><td>260 seconds (260171 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='SignInAndRedirect.testSignInHref()'><b>testSignInHref</b><br>Test class: SignInAndRedirect</td>
+<td></td>
+<td>2</td>
+<td>SignInAndRedirect@443118b0</td></tr>
+<tr>
+<td title='HeaderNavigation.testClickAbout()'><b>testClickAbout</b><br>Test class: HeaderNavigation</td>
+<td></td>
+<td>5</td>
+<td>HeaderNavigation@42a48628</td></tr>
+<tr>
+<td title='SearchFunctionality.testSearchFlood()'><b>testSearchFlood</b><br>Test class: SearchFunctionality</td>
+<td></td>
+<td>8</td>
+<td>SearchFunctionality@35d019a3</td></tr>
+<tr>
+<td title='SearchFunctionality.testSearchDisaster()'><b>testSearchDisaster</b><br>Test class: SearchFunctionality</td>
+<td></td>
+<td>9</td>
+<td>SearchFunctionality@35d019a3</td></tr>
+<tr>
+<td title='WhatToExpectFlow.testRefreshWhatToExpectPage()'><b>testRefreshWhatToExpectPage</b><br>Test class: WhatToExpectFlow</td>
+<td></td>
+<td>5</td>
+<td>WhatToExpectFlow@4802796d</td></tr>
+<tr>
+<td title='GetAssistancePages.testFillCheckboxQuestions()'><b>testFillCheckboxQuestions</b><br>Test class: GetAssistancePages</td>
+<td></td>
+<td>4</td>
+<td>GetAssistancePages@1aafa419</td></tr>
+<tr>
+<td title='FooterAndBanner.testGovernmentBannerDisplayed()'><b>testGovernmentBannerDisplayed</b><br>Test class: FooterAndBanner</td>
+<td></td>
+<td>9</td>
+<td>FooterAndBanner@13c9d689</td></tr>
+<tr>
+<td title='HomePageContent.testHeroBannerDisplayed()'><b>testHeroBannerDisplayed</b><br>Test class: HomePageContent</td>
+<td></td>
+<td>2</td>
+<td>HomePageContent@6069db50</td></tr>
+<tr>
+<td title='HomePageContent.testHomepageRefresh()'><b>testHomepageRefresh</b><br>Test class: HomePageContent</td>
+<td></td>
+<td>5</td>
+<td>HomePageContent@6069db50</td></tr>
+<tr>
+<td title='SearchFunctionality.testSearchHurricane()'><b>testSearchHurricane</b><br>Test class: SearchFunctionality</td>
+<td></td>
+<td>7</td>
+<td>SearchFunctionality@35d019a3</td></tr>
+<tr>
+<td title='HeaderNavigation.testBackToHomepageFromFAQ()'><b>testBackToHomepageFromFAQ</b><br>Test class: HeaderNavigation</td>
+<td></td>
+<td>8</td>
+<td>HeaderNavigation@42a48628</td></tr>
+<tr>
+<td title='WhatToExpectFlow.testScrollWhatToExpectPage()'><b>testScrollWhatToExpectPage</b><br>Test class: WhatToExpectFlow</td>
+<td></td>
+<td>4</td>
+<td>WhatToExpectFlow@4802796d</td></tr>
+<tr>
+<td title='FaqPage.testFAQPageLoads()'><b>testFAQPageLoads</b><br>Test class: FaqPage</td>
+<td></td>
+<td>2</td>
+<td>FaqPage@2a4fb17b</td></tr>
+<tr>
+<td title='GetAssistancePages.testSelectDropdownValue()'><b>testSelectDropdownValue</b><br>Test class: GetAssistancePages</td>
+<td></td>
+<td>4</td>
+<td>GetAssistancePages@1aafa419</td></tr>
+<tr>
+<td title='SignInAndRedirect.testSignInRedirectContent()'><b>testSignInRedirectContent</b><br>Test class: SignInAndRedirect</td>
+<td></td>
+<td>5</td>
+<td>SignInAndRedirect@443118b0</td></tr>
+<tr>
+<td title='SignInAndRedirect.testClickSignInChangesUrl()'><b>testClickSignInChangesUrl</b><br>Test class: SignInAndRedirect</td>
+<td></td>
+<td>5</td>
+<td>SignInAndRedirect@443118b0</td></tr>
+<tr>
+<td title='HomePageContent.testScrollBackToTop()'><b>testScrollBackToTop</b><br>Test class: HomePageContent</td>
+<td></td>
+<td>5</td>
+<td>HomePageContent@6069db50</td></tr>
+<tr>
+<td title='FooterAndBanner.testScrollToFooter()'><b>testScrollToFooter</b><br>Test class: FooterAndBanner</td>
+<td></td>
+<td>4</td>
+<td>FooterAndBanner@13c9d689</td></tr>
+<tr>
+<td title='FooterAndBanner.testClickPrivacyLink()'><b>testClickPrivacyLink</b><br>Test class: FooterAndBanner</td>
+<td></td>
+<td>8</td>
+<td>FooterAndBanner@13c9d689</td></tr>
+<tr>
+<td title='HomePageContent.testScrollToLocalResources()'><b>testScrollToLocalResources</b><br>Test class: HomePageContent</td>
+<td></td>
+<td>4</td>
+<td>HomePageContent@6069db50</td></tr>
+<tr>
+<td title='FaqPage.testClickCreateAccountFAQ()'><b>testClickCreateAccountFAQ</b><br>Test class: FaqPage</td>
+<td></td>
+<td>4</td>
+<td>FaqPage@2a4fb17b</td></tr>
+<tr>
+<td title='FaqPage.testFAQPageRefresh()'><b>testFAQPageRefresh</b><br>Test class: FaqPage</td>
+<td></td>
+<td>5</td>
+<td>FaqPage@2a4fb17b</td></tr>
+<tr>
+<td title='FaqPage.testCommonTechQuestionsVisible()'><b>testCommonTechQuestionsVisible</b><br>Test class: FaqPage</td>
+<td></td>
+<td>3</td>
+<td>FaqPage@2a4fb17b</td></tr>
+<tr>
+<td title='WhatToExpectFlow.testLoginGovMentioned()'><b>testLoginGovMentioned</b><br>Test class: WhatToExpectFlow</td>
+<td></td>
+<td>2</td>
+<td>WhatToExpectFlow@4802796d</td></tr>
+<tr>
+<td title='WhatToExpectFlow.testWhatToExpectPageLoads()'><b>testWhatToExpectPageLoads</b><br>Test class: WhatToExpectFlow</td>
+<td></td>
+<td>2</td>
+<td>WhatToExpectFlow@4802796d</td></tr>
+<tr>
+<td title='WhatToExpectFlow.testNavigateAwayAndBack()'><b>testNavigateAwayAndBack</b><br>Test class: WhatToExpectFlow</td>
+<td></td>
+<td>7</td>
+<td>WhatToExpectFlow@4802796d</td></tr>
+<tr>
+<td title='HomePageContent.testHomepageLoads()'><b>testHomepageLoads</b><br>Test class: HomePageContent</td>
+<td></td>
+<td>8</td>
+<td>HomePageContent@6069db50</td></tr>
+<tr>
+<td title='FaqPage.testClickSignInErrorFAQ()'><b>testClickSignInErrorFAQ</b><br>Test class: FaqPage</td>
+<td></td>
+<td>4</td>
+<td>FaqPage@2a4fb17b</td></tr>
+<tr>
+<td title='HeaderNavigation.testNavigateToFAQs()'><b>testNavigateToFAQs</b><br>Test class: HeaderNavigation</td>
+<td></td>
+<td>2</td>
+<td>HeaderNavigation@42a48628</td></tr>
+<tr>
+<td title='HeaderNavigation.testClickGetAssistance()'><b>testClickGetAssistance</b><br>Test class: HeaderNavigation</td>
+<td></td>
+<td>14</td>
+<td>HeaderNavigation@42a48628</td></tr>
+<tr>
+<td title='GetAssistancePages.testClearAnswersOrResultsArea()'><b>testClearAnswersOrResultsArea</b><br>Test class: GetAssistancePages</td>
+<td></td>
+<td>6</td>
+<td>GetAssistancePages@1aafa419</td></tr>
+<tr>
+<td title='GetAssistancePages.testFindAssistancePageLoads()'><b>testFindAssistancePageLoads</b><br>Test class: GetAssistancePages</td>
+<td></td>
+<td>4</td>
+<td>GetAssistancePages@1aafa419</td></tr>
+<tr>
+<td title='GetAssistancePages.testFillRadioQuestions()'><b>testFillRadioQuestions</b><br>Test class: GetAssistancePages</td>
+<td></td>
+<td>5</td>
+<td>GetAssistancePages@1aafa419</td></tr>
+<tr>
+<td title='HeaderNavigation.testClickHelp()'><b>testClickHelp</b><br>Test class: HeaderNavigation</td>
+<td></td>
+<td>5</td>
+<td>HeaderNavigation@42a48628</td></tr>
+<tr>
+<td title='SignInAndRedirect.testBackNavigationAfterSignIn()'><b>testBackNavigationAfterSignIn</b><br>Test class: SignInAndRedirect</td>
+<td></td>
+<td>9</td>
+<td>SignInAndRedirect@443118b0</td></tr>
+<tr>
+<td title='FooterAndBanner.testBackNavigationFromPrivacy()'><b>testBackNavigationFromPrivacy</b><br>Test class: FooterAndBanner</td>
+<td></td>
+<td>7</td>
+<td>FooterAndBanner@13c9d689</td></tr>
+<tr>
+<td title='SignInAndRedirect.testSignInButtonVisible()'><b>testSignInButtonVisible</b><br>Test class: SignInAndRedirect</td>
+<td></td>
+<td>11</td>
+<td>SignInAndRedirect@443118b0</td></tr>
+<tr>
+<td title='SearchFunctionality.testSearchBarPresent()'><b>testSearchBarPresent</b><br>Test class: SearchFunctionality</td>
+<td></td>
+<td>8</td>
+<td>SearchFunctionality@35d019a3</td></tr>
+<tr>
+<td title='SearchFunctionality.testEmptySearch()'><b>testEmptySearch</b><br>Test class: SearchFunctionality</td>
+<td></td>
+<td>7</td>
+<td>SearchFunctionality@35d019a3</td></tr>
+<tr>
+<td title='FooterAndBanner.testFemaGovLinkExists()'><b>testFemaGovLinkExists</b><br>Test class: FooterAndBanner</td>
+<td></td>
+<td>4</td>
+<td>FooterAndBanner@13c9d689</td></tr>
+</table><p>
+</body>
+</html>

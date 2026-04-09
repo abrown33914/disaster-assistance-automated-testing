@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="DisasterAssistance Test Suite" parallel="false" thread-count="1">
+    <test name="DisasterAssistance Tests" preserve-order="true" verbose="2">
+        <classes>
+            <class name="HomePageContent"/>
+            <class name="HeaderNavigation"/>
+            <class name="SearchFunctionality"/>
+            <class name="FaqPage"/>
+            <class name="GetAssistancePages"/>
+            <class name="WhatToExpectFlow"/>
+            <class name="SignInAndRedirect"/>
+            <class name="FooterAndBanner"/>
+        </classes>
+    </test>
+</suite>
